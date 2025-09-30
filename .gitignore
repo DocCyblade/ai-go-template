@@ -1,0 +1,15 @@
+# Go build cache
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Environment
+.env
+.idea/
+.vscode/settings.json
+.DS_Store

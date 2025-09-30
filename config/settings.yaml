@@ -1,0 +1,6 @@
+app:
+  log_level: info
+  output: text
+
+cli:
+  default_name: friend
